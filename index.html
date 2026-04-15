@@ -1,0 +1,2631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Karur Plywood & Company | Best Plywood Dealer in Karur, Tamil Nadu</title>
+<meta name="description" content="Karur's most trusted wholesale & retail plywood shop. Premium plywood, doors, laminates & hardware. Get instant WhatsApp quote. Visit our showroom today!"/>
+<meta name="keywords" content="plywood shop Karur, best plywood dealer Karur, doors laminates Karur, hardware shop Karur, wholesale plywood Tamil Nadu"/>
+<meta property="og:title" content="Karur Plywood & Company | Best Plywood Dealer in Karur"/>
+<meta property="og:description" content="Karur's most trusted wholesale & retail plywood, doors, laminates & hardware store. 25+ years of trust."/>
+<meta property="og:type" content="website"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
+<style>
+/* ═══════════════════════════════════════════════
+   CSS VARIABLES & RESET
+═══════════════════════════════════════════════ */
+:root {
+  --bg: #0E0B08;
+  --bg2: #161009;
+  --surface: #1C140D;
+  --surface2: #241A10;
+  --wood: #C8884A;
+  --wood-light: #E0A86A;
+  --wood-pale: #F5E6CC;
+  --wood-deep: #8B5E2A;
+  --cream: #FAF3E8;
+  --green: #2A6B1A;
+  --green-light: #3D9127;
+  --wa: #25D366;
+  --wa-dark: #128C7E;
+  --accent: #E8B820;
+  --text: #F0E8DC;
+  --text-muted: #9A8070;
+  --text-soft: #C8B8A0;
+  --border: rgba(200,136,74,0.15);
+  --border2: rgba(200,136,74,0.3);
+  --white: #FFFFFF;
+  --shadow: 0 20px 60px rgba(0,0,0,0.5);
+  --shadow-sm: 0 4px 20px rgba(0,0,0,0.3);
+  --radius: 12px;
+  --radius-lg: 20px;
+}
+
+*,*::before,*::after { margin:0;padding:0;box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  overflow-x: hidden;
+  cursor: default;
+}
+
+/* ═══════════════════════════════════════════════
+   TYPOGRAPHY
+═══════════════════════════════════════════════ */
+.display {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  line-height: 1.05;
+}
+.display-italic {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 400;
+}
+h1,h2,h3 { font-family:'Cormorant Garamond',serif; font-weight:700; }
+p { color: var(--text-soft); font-size:15px; line-height:1.75; }
+a { text-decoration:none; color:inherit; }
+
+/* ═══════════════════════════════════════════════
+   SCROLLBAR
+═══════════════════════════════════════════════ */
+::-webkit-scrollbar { width:6px; }
+::-webkit-scrollbar-track { background:var(--bg2); }
+::-webkit-scrollbar-thumb { background:var(--wood-deep); border-radius:3px; }
+
+/* ═══════════════════════════════════════════════
+   NAV
+═══════════════════════════════════════════════ */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 48px;
+  height: 70px;
+  background: rgba(14,11,8,0.92);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  transition: all 0.3s;
+}
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+.nav-logo-icon {
+  width: 38px; height: 38px;
+  background: linear-gradient(135deg, var(--wood), var(--wood-deep));
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+.nav-logo-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--text);
+  line-height: 1.2;
+}
+.nav-logo-sub {
+  font-size: 10px;
+  color: var(--wood);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 500;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+}
+.nav-links a {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-muted);
+  padding: 7px 14px;
+  border-radius: 6px;
+  transition: all 0.2s;
+  letter-spacing: 0.3px;
+}
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--wood-light);
+  background: rgba(200,136,74,0.1);
+}
+.nav-wa {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--wa);
+  color: white !important;
+  padding: 8px 18px !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  font-size: 13px !important;
+  transition: transform 0.2s, box-shadow 0.2s !important;
+}
+.nav-wa:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(37,211,102,0.35) !important;
+  background: var(--wa) !important;
+}
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 5px;
+}
+.hamburger span {
+  width: 24px; height: 2px;
+  background: var(--wood-light);
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+
+/* Mobile Nav */
+.mobile-nav {
+  display: none;
+  position: fixed;
+  top: 70px; left: 0; right: 0;
+  background: rgba(14,11,8,0.98);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  z-index: 999;
+  padding: 20px 24px;
+  flex-direction: column;
+  gap: 4px;
+}
+.mobile-nav.open { display: flex; }
+.mobile-nav a {
+  font-size: 15px;
+  color: var(--text-soft);
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+.mobile-nav a:hover,
+.mobile-nav a.active {
+  color: var(--wood-light);
+  background: rgba(200,136,74,0.1);
+}
+
+/* ═══════════════════════════════════════════════
+   PAGE SYSTEM
+═══════════════════════════════════════════════ */
+.page { display:none; padding-top:70px; min-height:100vh; }
+.page.active { display:block; animation: fadeIn 0.4s ease; }
+@keyframes fadeIn { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+
+/* ═══════════════════════════════════════════════
+   FLOATING WHATSAPP BUTTON
+═══════════════════════════════════════════════ */
+.wa-float {
+  position: fixed;
+  bottom: 28px; right: 28px;
+  z-index: 9999;
+  background: var(--wa);
+  color: white;
+  border-radius: 50px;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  box-shadow: 0 8px 32px rgba(37,211,102,0.4);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  animation: waPulse 2.5s ease-in-out infinite;
+  text-decoration: none;
+}
+.wa-float:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 40px rgba(37,211,102,0.55);
+  animation: none;
+}
+.wa-float svg { width:22px; height:22px; fill:white; flex-shrink:0; }
+.wa-float-label { white-space:nowrap; }
+@keyframes waPulse {
+  0%,100% { box-shadow: 0 8px 32px rgba(37,211,102,0.4); }
+  50% { box-shadow: 0 8px 40px rgba(37,211,102,0.65); }
+}
+
+/* ═══════════════════════════════════════════════
+   COMMON SECTION STYLES
+═══════════════════════════════════════════════ */
+.section { padding: 100px 0; }
+.section-inner { max-width: 1200px; margin: 0 auto; padding: 0 48px; }
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--wood);
+  margin-bottom: 16px;
+}
+.section-tag::before {
+  content: '';
+  width: 24px; height: 1px;
+  background: var(--wood);
+}
+.section-title {
+  font-size: clamp(36px, 4.5vw, 56px);
+  color: var(--text);
+  margin-bottom: 16px;
+  line-height: 1.1;
+}
+.section-title span { color: var(--wood-light); }
+.section-sub { font-size: 16px; color: var(--text-muted); max-width: 540px; }
+
+/* Divider */
+.divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border2), transparent);
+  margin: 0;
+}
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--wood), transparent);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.card:hover { border-color: var(--border2); transform: translateY(-4px); box-shadow: var(--shadow-sm); }
+.card:hover::before { opacity: 1; }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+  text-decoration: none;
+  font-family: 'Outfit', sans-serif;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--wood), var(--wood-deep));
+  color: white;
+  box-shadow: 0 4px 20px rgba(200,136,74,0.3);
+}
+.btn-primary:hover { transform:translateY(-2px); box-shadow:0 8px 30px rgba(200,136,74,0.45); }
+.btn-wa {
+  background: var(--wa);
+  color: white;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.3);
+}
+.btn-wa:hover { transform:translateY(-2px); box-shadow:0 8px 30px rgba(37,211,102,0.45); }
+.btn-outline {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border2);
+}
+.btn-outline:hover { border-color: var(--wood); color: var(--wood-light); background: rgba(200,136,74,0.05); }
+.btn-ghost { background:transparent; color:var(--wood-light); padding:14px 0; }
+.btn-ghost:hover { color:var(--wood); }
+
+/* Grid */
+.grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.grid-4 { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+
+/* Badge */
+.badge {
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  font-size:11px;
+  font-weight:600;
+  padding:4px 10px;
+  border-radius:20px;
+  letter-spacing:0.5px;
+}
+.badge-wood { background:rgba(200,136,74,0.15); color:var(--wood-light); }
+.badge-green { background:rgba(37,211,102,0.12); color:#4AE082; }
+.badge-accent { background:rgba(232,184,32,0.15); color:var(--accent); }
+
+/* ═══════════════════════════════════════════════
+   ████  HOME PAGE  ████
+═══════════════════════════════════════════════ */
+
+/* HERO */
+.hero {
+  min-height: calc(100vh - 70px);
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 80% at 70% 50%, rgba(200,136,74,0.08) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 10% 80%, rgba(139,94,42,0.06) 0%, transparent 60%),
+    var(--bg);
+}
+.hero-grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-size: 256px;
+}
+.hero-lines {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(200,136,74,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200,136,74,0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 48px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  width: 100%;
+}
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(200,136,74,0.1);
+  border: 1px solid var(--border2);
+  border-radius: 30px;
+  padding: 6px 16px;
+  font-size: 12px;
+  color: var(--wood-light);
+  font-weight: 500;
+  margin-bottom: 28px;
+  letter-spacing: 0.5px;
+}
+.hero-tag-dot {
+  width: 6px; height: 6px;
+  background: var(--wa);
+  border-radius: 50%;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+@keyframes pulse { 0%,100%{opacity:1}50%{opacity:0.4} }
+.hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(48px, 5.5vw, 76px);
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.0;
+  margin-bottom: 10px;
+}
+.hero-title-accent {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--wood-light);
+  display: block;
+}
+.hero-sub {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin: 20px 0 36px;
+  line-height: 1.8;
+  max-width: 440px;
+}
+.hero-ctas {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+}
+.hero-stats {
+  display: flex;
+  gap: 32px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+.hero-stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--wood-light);
+  line-height: 1;
+}
+.hero-stat-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+/* Hero visual */
+.hero-visual {
+  position: relative;
+}
+.hero-visual-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  overflow: hidden;
+  aspect-ratio: 4/5;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+}
+.hero-visual-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #2A1A08 0%, #1a1006 50%, #0E0B08 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 160px;
+  opacity: 0.12;
+}
+.hero-visual-content {
+  position: relative;
+  z-index: 2;
+  padding: 32px;
+  width: 100%;
+  background: linear-gradient(0deg, rgba(14,11,8,0.95) 0%, transparent 100%);
+}
+.hero-visual-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.hero-product-chip {
+  background: rgba(200,136,74,0.1);
+  border: 1px solid var(--border2);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--wood-light);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.hero-visual-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+.hero-visual-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.hero-badge-float {
+  position: absolute;
+  top: 24px; right: 24px;
+  background: var(--surface2);
+  border: 1px solid var(--border2);
+  border-radius: 12px;
+  padding: 14px 18px;
+  text-align: center;
+}
+.hero-badge-float-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+}
+.hero-badge-float-label {
+  font-size: 10px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+/* TRUST BAR */
+.trust-bar {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 28px 0;
+}
+.trust-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.trust-icon {
+  width: 44px; height: 44px;
+  background: rgba(200,136,74,0.1);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.trust-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--wood-light);
+  line-height: 1;
+}
+.trust-label { font-size: 12px; color: var(--text-muted); font-weight: 500; }
+.trust-sep { width: 1px; height: 44px; background: var(--border); }
+
+/* PRODUCTS SECTION */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 56px;
+}
+.product-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  group: true;
+}
+.product-card:hover { border-color: var(--border2); transform: translateY(-6px); box-shadow: 0 20px 50px rgba(0,0,0,0.4); }
+.product-card-visual {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 70px;
+  position: relative;
+  overflow: hidden;
+}
+.product-card-visual::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, var(--surface) 0%, transparent 60%);
+}
+.product-card-body { padding: 20px 24px 24px; }
+.product-card-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+.product-card-desc { font-size: 13px; color: var(--text-muted); margin-bottom: 16px; line-height: 1.6; }
+.product-card-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+.product-tag {
+  font-size: 11px;
+  background: rgba(200,136,74,0.1);
+  color: var(--wood);
+  padding: 3px 10px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  font-weight: 500;
+}
+.product-card-link {
+  font-size: 13px;
+  color: var(--wood-light);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: gap 0.2s;
+}
+.product-card:hover .product-card-link { gap: 10px; }
+
+/* WHY US */
+.why-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 56px; }
+.why-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  transition: all 0.3s;
+}
+.why-card:hover { border-color: var(--border2); transform: translateY(-3px); }
+.why-icon {
+  width: 52px; height: 52px;
+  background: linear-gradient(135deg, rgba(200,136,74,0.2), rgba(139,94,42,0.1));
+  border: 1px solid var(--border2);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+.why-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+.why-desc { font-size: 13px; color: var(--text-muted); line-height: 1.7; }
+
+/* WA BANNER */
+.wa-banner {
+  background: linear-gradient(135deg, #0D2B17, #0A1F10);
+  border: 1px solid rgba(37,211,102,0.2);
+  border-radius: 24px;
+  padding: 56px 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  position: relative;
+  overflow: hidden;
+}
+.wa-banner::before {
+  content: '';
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, rgba(37,211,102,0.08), transparent 70%);
+  pointer-events: none;
+}
+.wa-banner-icon { font-size: 60px; flex-shrink: 0; }
+.wa-banner-text { flex: 1; }
+.wa-banner-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+.wa-banner-sub { font-size: 15px; color: rgba(255,255,255,0.55); }
+.wa-banner-btns { display: flex; gap: 12px; flex-shrink: 0; flex-wrap: wrap; }
+
+/* TESTIMONIALS */
+.testimonials-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 56px; }
+.testimonial-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  transition: all 0.3s;
+  position: relative;
+}
+.testimonial-card:hover { border-color: var(--border2); transform: translateY(-3px); }
+.testimonial-quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 64px;
+  color: var(--wood);
+  line-height: 0.5;
+  margin-bottom: 20px;
+  opacity: 0.4;
+}
+.testimonial-text { font-size: 14px; color: var(--text-soft); line-height: 1.8; margin-bottom: 24px; font-style: italic; }
+.testimonial-stars { color: var(--accent); font-size: 14px; letter-spacing: 2px; margin-bottom: 12px; }
+.testimonial-author { font-weight: 600; font-size: 14px; color: var(--text); }
+.testimonial-role { font-size: 12px; color: var(--text-muted); }
+
+/* BRANDS */
+.brands-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 48px;
+}
+.brand-chip {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+  transition: all 0.2s;
+  cursor: default;
+}
+.brand-chip:hover { border-color: var(--border2); color: var(--wood-light); background: rgba(200,136,74,0.05); }
+
+/* MAP SECTION */
+.map-container {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: 1fr 340px;
+}
+.map-embed {
+  height: 380px;
+  background: linear-gradient(135deg, #1a1206, #0E0B08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.map-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(rgba(200,136,74,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200,136,74,0.03) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+.map-pin {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+.map-pin-icon { font-size: 48px; margin-bottom: 12px; }
+.map-pin-label { font-size: 14px; color: var(--text-muted); }
+.map-pin-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+.map-info {
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-left: 1px solid var(--border);
+}
+.map-info-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.map-info-icon {
+  width: 36px; height: 36px;
+  background: rgba(200,136,74,0.1);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+.map-info-label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; font-weight: 600; margin-bottom: 2px; }
+.map-info-value { font-size: 14px; color: var(--text-soft); line-height: 1.6; }
+
+/* ═══════════════════════════════════════════════
+   ████  ABOUT PAGE  ████
+═══════════════════════════════════════════════ */
+.about-hero {
+  background: linear-gradient(135deg, var(--surface) 0%, var(--bg2) 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 80px 0;
+}
+.about-hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 48px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.about-visual {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 120px;
+  position: relative;
+  overflow: hidden;
+}
+.about-visual-decor {
+  position: absolute;
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(200,136,74,0.12), transparent 70%);
+  bottom: -50px; right: -50px;
+}
+.about-story-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(40px,5vw,60px);
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+.about-story-body {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.85;
+  margin-bottom: 16px;
+}
+.about-values { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 48px; }
+.value-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  transition: all 0.3s;
+}
+.value-card:hover { border-color: var(--border2); }
+.value-icon { font-size: 28px; margin-bottom: 10px; }
+.value-title { font-weight: 600; font-size: 14px; color: var(--text); margin-bottom: 4px; }
+.value-desc { font-size: 12px; color: var(--text-muted); line-height: 1.6; }
+
+.milestones {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  margin-top: 56px;
+}
+.milestone {
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px 20px;
+  transition: all 0.3s;
+}
+.milestone:hover { border-color: var(--border2); transform:translateY(-3px); }
+.milestone-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--wood-light);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.milestone-label { font-size: 13px; color: var(--text-muted); font-weight: 500; }
+
+/* ═══════════════════════════════════════════════
+   ████  PRODUCTS PAGE  ████
+═══════════════════════════════════════════════ */
+.products-page-hero {
+  background: linear-gradient(135deg, var(--surface) 0%, var(--bg2) 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 70px 0;
+  text-align: center;
+}
+.products-page-hero .section-inner { max-width: 700px; }
+
+.product-categories { margin-top: 48px; display: flex; flex-direction: column; gap: 80px; }
+
+.product-category-section { scroll-margin-top: 90px; }
+.product-category-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 36px;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.product-category-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(32px,4vw,48px);
+  font-weight: 700;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.product-category-icon-big {
+  width: 56px; height: 56px;
+  background: linear-gradient(135deg, rgba(200,136,74,0.2), rgba(139,94,42,0.1));
+  border: 1px solid var(--border2);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+.product-items-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+.product-item-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  transition: all 0.3s;
+}
+.product-item-card:hover { border-color: var(--border2); transform:translateY(-3px); }
+.product-item-emoji { font-size: 36px; margin-bottom: 14px; display: block; }
+.product-item-name { font-weight: 700; font-size: 16px; color: var(--text); margin-bottom: 6px; }
+.product-item-desc { font-size: 13px; color: var(--text-muted); line-height: 1.7; margin-bottom: 14px; }
+.product-item-specs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+
+/* FAQ */
+.faq-list { margin-top: 56px; display: flex; flex-direction: column; gap: 12px; }
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+.faq-item.open { border-color: var(--border2); }
+.faq-q {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  background: none;
+  border: none;
+  color: var(--text);
+  font-family: 'Outfit', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  gap: 16px;
+}
+.faq-arrow {
+  width: 28px; height: 28px;
+  background: rgba(200,136,74,0.1);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.3s;
+  font-size: 14px;
+  color: var(--wood);
+}
+.faq-item.open .faq-arrow { transform: rotate(180deg); }
+.faq-a {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s;
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+.faq-item.open .faq-a { max-height: 200px; padding: 0 24px 20px; }
+
+/* ═══════════════════════════════════════════════
+   ████  CONTACT PAGE  ████
+═══════════════════════════════════════════════ */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+  margin-top: 56px;
+}
+.contact-info-item {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+.contact-info-icon {
+  width: 52px; height: 52px;
+  background: linear-gradient(135deg, rgba(200,136,74,0.15), rgba(139,94,42,0.08));
+  border: 1px solid var(--border2);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+.contact-info-label { font-size: 12px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600; margin-bottom: 4px; }
+.contact-info-value { font-size: 16px; color: var(--text); font-weight: 500; line-height: 1.5; }
+.contact-info-sub { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+
+.contact-form-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 40px;
+}
+.contact-form-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 24px;
+}
+.form-group { margin-bottom: 20px; }
+.form-label { display: block; font-size: 12px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+.form-input {
+  width: 100%;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+  color: var(--text);
+  font-family: 'Outfit', sans-serif;
+  transition: border-color 0.2s;
+  outline: none;
+  resize: none;
+}
+.form-input:focus { border-color: var(--wood); }
+.form-input::placeholder { color: var(--text-muted); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.wa-contact-card {
+  background: linear-gradient(135deg, #0D2B17, #091810);
+  border: 1px solid rgba(37,211,102,0.2);
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.wa-contact-icon { font-size: 36px; }
+.wa-contact-title { font-weight: 700; font-size: 16px; color: var(--text); margin-bottom: 4px; }
+.wa-contact-sub { font-size: 13px; color: rgba(255,255,255,0.5); }
+
+/* ═══════════════════════════════════════════════
+   ████  LOCATION PAGE  ████
+═══════════════════════════════════════════════ */
+.location-hero {
+  background: linear-gradient(135deg, var(--surface) 0%, var(--bg2) 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 70px 0;
+  text-align: center;
+}
+.location-grid { display: grid; grid-template-columns: 1fr 360px; gap: 40px; margin-top: 48px; align-items: start; }
+.location-map-big {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+  height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.location-map-grid {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(rgba(200,136,74,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200,136,74,0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+.location-map-content { position: relative; z-index:2; text-align: center; }
+.location-sidebar { display: flex; flex-direction: column; gap: 16px; }
+.location-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  transition: all 0.3s;
+}
+.location-card:hover { border-color: var(--border2); }
+.location-card-title { font-weight: 700; font-size: 14px; color: var(--text); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+.location-card-body { font-size: 13px; color: var(--text-muted); line-height: 1.8; }
+.hours-row { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+.hours-row:last-child { border-bottom: none; }
+.hours-day { color: var(--text-muted); }
+.hours-time { color: var(--text-soft); font-weight: 500; }
+.hours-closed { color: var(--text-muted); opacity: 0.5; }
+
+.service-areas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.area-tag {
+  background: rgba(200,136,74,0.08);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 12px;
+  color: var(--wood);
+  font-weight: 500;
+}
+
+/* ═══════════════════════════════════════════════
+   ████  BLOG PAGE  ████
+═══════════════════════════════════════════════ */
+.blog-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 48px; }
+.blog-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.blog-card:hover { border-color: var(--border2); transform: translateY(-4px); box-shadow: var(--shadow-sm); }
+.blog-card-visual {
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px;
+  position: relative;
+  overflow: hidden;
+}
+.blog-card-body { padding: 24px; }
+.blog-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.blog-card-cat { font-size: 11px; font-weight: 600; color: var(--wood); letter-spacing: 1px; text-transform: uppercase; }
+.blog-card-read { font-size: 11px; color: var(--text-muted); }
+.blog-card-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 10px;
+  line-height: 1.3;
+}
+.blog-card-excerpt { font-size: 13px; color: var(--text-muted); line-height: 1.7; margin-bottom: 18px; }
+.blog-card-footer { display: flex; align-items: center; justify-content: space-between; }
+.blog-card-author { font-size: 12px; color: var(--text-muted); font-weight: 500; }
+.blog-read-link { font-size: 13px; color: var(--wood-light); font-weight: 600; display: flex; align-items: center; gap: 4px; }
+
+/* ═══════════════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════════════ */
+footer {
+  background: var(--bg2);
+  border-top: 1px solid var(--border);
+}
+.footer-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 64px 48px 48px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+}
+.footer-brand-desc { font-size: 14px; color: var(--text-muted); line-height: 1.8; margin: 16px 0 24px; max-width: 280px; }
+.footer-social { display: flex; gap: 10px; }
+.social-btn {
+  width: 36px; height: 36px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.social-btn:hover { border-color: var(--border2); background: rgba(200,136,74,0.1); }
+.footer-col-title { font-size: 12px; font-weight: 700; color: var(--wood); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px; }
+.footer-links { display: flex; flex-direction: column; gap: 10px; }
+.footer-link {
+  font-size: 14px;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.footer-link:hover { color: var(--wood-light); }
+.footer-bottom {
+  border-top: 1px solid var(--border);
+  padding: 20px 48px;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.footer-bottom-text { font-size: 13px; color: var(--text-muted); }
+.footer-bottom-links { display: flex; gap: 20px; }
+.footer-bottom-link { font-size: 12px; color: var(--text-muted); cursor: pointer; transition: color 0.2s; }
+.footer-bottom-link:hover { color: var(--wood); }
+
+/* ═══════════════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 48px; }
+  .hero-visual { display: none; }
+  .products-grid { grid-template-columns: repeat(2,1fr); }
+  .about-hero-inner { grid-template-columns: 1fr; }
+  .about-visual { display: none; }
+  .milestones { grid-template-columns: repeat(2,1fr); }
+  .contact-grid { grid-template-columns: 1fr; }
+  .location-grid { grid-template-columns: 1fr; }
+  .location-map-big { height: 300px; }
+  .footer-main { grid-template-columns: 1fr 1fr; }
+  .map-container { grid-template-columns: 1fr; }
+  .product-items-grid { grid-template-columns: repeat(2,1fr); }
+}
+
+@media (max-width: 768px) {
+  nav { padding: 0 20px; }
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .section-inner { padding: 0 20px; }
+  .section { padding: 64px 0; }
+  .hero-inner { padding: 60px 20px; }
+  .hero-ctas { flex-direction: column; }
+  .hero-stats { gap: 20px; flex-wrap: wrap; }
+  .products-grid { grid-template-columns: 1fr; }
+  .why-grid { grid-template-columns: 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+  .trust-bar-inner { gap: 16px; }
+  .trust-sep { display: none; }
+  .wa-banner { flex-direction: column; text-align: center; padding: 40px 24px; }
+  .wa-banner-btns { justify-content: center; }
+  .milestones { grid-template-columns: repeat(2,1fr); }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .about-values { grid-template-columns: 1fr; }
+  .footer-main { grid-template-columns: 1fr; gap: 32px; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+  .footer-main, .footer-bottom { padding-left: 20px; padding-right: 20px; }
+  .map-container { grid-template-columns: 1fr; }
+  .blog-grid { grid-template-columns: 1fr; }
+  .product-items-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .contact-form-card { padding: 24px; }
+  .wa-float-label { display: none; }
+  .wa-float { padding: 14px; border-radius: 50%; }
+}
+</style>
+</head>
+<body>
+
+<!-- ════════════ FLOATING WHATSAPP ════════════ -->
+<a class="wa-float" href="https://wa.me/919159666538?text=Hi%2C+I%27m+interested+in+your+products.+Can+you+help+me%3F" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+  <span class="wa-float-label">Chat on WhatsApp</span>
+</a>
+
+<!-- ════════════ NAV ════════════ -->
+<nav>
+  <div class="nav-logo" onclick="showPage('home')">
+    <div class="nav-logo-icon">🪵</div>
+    <div>
+      <div class="nav-logo-text">Karur Plywood</div>
+      <div class="nav-logo-sub">&amp; Company</div>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage('home')" data-page="home" class="active">Home</a></li>
+    <li><a href="#" onclick="showPage('about')" data-page="about">About</a></li>
+    <li><a href="#" onclick="showPage('products')" data-page="products">Products</a></li>
+    <li><a href="#" onclick="showPage('blog')" data-page="blog">Blog</a></li>
+    <li><a href="#" onclick="showPage('location')" data-page="location">Location</a></li>
+    <li><a href="#" onclick="showPage('contact')" data-page="contact">Contact</a></li>
+    <li><a class="nav-wa" href="https://wa.me/919159666538?text=Hi%2C+I+need+help+with+plywood." target="_blank" rel="noopener">
+      💬 WhatsApp
+    </a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMobileNav()" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#" onclick="showPage('home');toggleMobileNav()" data-page="home">🏠 Home</a>
+  <a href="#" onclick="showPage('about');toggleMobileNav()" data-page="about">🏢 About Us</a>
+  <a href="#" onclick="showPage('products');toggleMobileNav()" data-page="products">📦 Products</a>
+  <a href="#" onclick="showPage('blog');toggleMobileNav()" data-page="blog">✍️ Blog</a>
+  <a href="#" onclick="showPage('location');toggleMobileNav()" data-page="location">📍 Location</a>
+  <a href="#" onclick="showPage('contact');toggleMobileNav()" data-page="contact">📞 Contact</a>
+  <a href="https://wa.me/919159666538?text=Hi%2C+I+need+help+with+plywood." target="_blank" style="color:#25D366 !important;font-weight:700;margin-top:8px;">💬 Chat on WhatsApp</a>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     ████  PAGE: HOME  ████
+══════════════════════════════════════════════════ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grain"></div>
+    <div class="hero-lines"></div>
+    <div class="hero-inner">
+      <div>
+        <div class="hero-tag">
+          <span class="hero-tag-dot"></span>
+          Karur's Most Trusted Plywood Store
+        </div>
+        <h1 class="hero-title">
+          Quality Wood.<br/>
+          <span class="hero-title-accent">Trusted Since Day One.</span>
+        </h1>
+        <p class="hero-sub">
+          Wholesale &amp; retail supply of premium plywood, doors, laminates &amp; hardware. 
+          Serving contractors, builders &amp; homeowners across Karur and nearby districts.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-wa" href="https://wa.me/919159666538?text=Hi%2C+I%27m+interested+in+your+products.+Can+you+send+me+a+price+list%3F" target="_blank" rel="noopener">
+            💬 Get WhatsApp Quote
+          </a>
+          <a class="btn btn-outline" href="tel:+919159666538">
+            📞 Call Now
+          </a>
+          <button class="btn btn-ghost" onclick="showPage('products')">
+            Explore Products →
+          </button>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num">25+</div>
+            <div class="hero-stat-label">Years of Trust</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">500+</div>
+            <div class="hero-stat-label">Happy Customers</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">20+</div>
+            <div class="hero-stat-label">Top Brands</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">4</div>
+            <div class="hero-stat-label">Product Categories</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-visual-card">
+          <div class="hero-visual-bg">🪵</div>
+          <div class="hero-badge-float">
+            <div class="hero-badge-float-num">ISI</div>
+            <div class="hero-badge-float-label">Certified</div>
+          </div>
+          <div class="hero-visual-content">
+            <div class="hero-visual-grid">
+              <div class="hero-product-chip">🪵 Plywood</div>
+              <div class="hero-product-chip">🚪 Doors</div>
+              <div class="hero-product-chip">🎨 Laminates</div>
+              <div class="hero-product-chip">🔩 Hardware</div>
+            </div>
+            <div class="hero-visual-title">Premium Quality Products</div>
+            <div class="hero-visual-sub">CenturyPly · Greenply · Merino · Greenlam</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="trust-bar-inner">
+      <div class="trust-item">
+        <div class="trust-icon">🏆</div>
+        <div>
+          <div class="trust-num">25+ Years</div>
+          <div class="trust-label">Established Business</div>
+        </div>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <div class="trust-icon">✅</div>
+        <div>
+          <div class="trust-num">ISI Marked</div>
+          <div class="trust-label">Genuine Products Only</div>
+        </div>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <div class="trust-icon">🚚</div>
+        <div>
+          <div class="trust-num">Same Day</div>
+          <div class="trust-label">Delivery in Karur</div>
+        </div>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <div class="trust-icon">💼</div>
+        <div>
+          <div class="trust-num">Wholesale</div>
+          <div class="trust-label">Bulk Pricing Available</div>
+        </div>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <div class="trust-icon">🌟</div>
+        <div>
+          <div class="trust-num">500+</div>
+          <div class="trust-label">Satisfied Customers</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCTS SECTION -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-tag">Our Products</div>
+      <h2 class="section-title">Everything You Need for <span>Your Project</span></h2>
+      <p class="section-sub">From raw plywood to finished doors — we stock it all. Wholesale and retail, for builders and homeowners.</p>
+      <div class="products-grid">
+        <div class="product-card" onclick="showPage('products')">
+          <div class="product-card-visual" style="background:linear-gradient(135deg,#2A1A08,#1a1006)">🪵</div>
+          <div class="product-card-body">
+            <div class="product-card-name">Plywood</div>
+            <div class="product-card-desc">ISI-marked BWR, MR, commercial and film-faced plywood in all thickness grades.</div>
+            <div class="product-card-items">
+              <span class="product-tag">BWR Grade</span>
+              <span class="product-tag">MR Grade</span>
+              <span class="product-tag">Commercial</span>
+              <span class="product-tag">Marine</span>
+            </div>
+            <div class="product-card-link">View Products <span>→</span></div>
+          </div>
+        </div>
+        <div class="product-card" onclick="showPage('products')">
+          <div class="product-card-visual" style="background:linear-gradient(135deg,#0D2020,#081515)">🚪</div>
+          <div class="product-card-body">
+            <div class="product-card-name">Doors</div>
+            <div class="product-card-desc">Flush doors, moulded doors, panel doors and PVC doors for homes and offices.</div>
+            <div class="product-card-items">
+              <span class="product-tag">Flush Door</span>
+              <span class="product-tag">Moulded</span>
+              <span class="product-tag">Panel Door</span>
+              <span class="product-tag">PVC</span>
+            </div>
+            <div class="product-card-link">View Products <span>→</span></div>
+          </div>
+        </div>
+        <div class="product-card" onclick="showPage('products')">
+          <div class="product-card-visual" style="background:linear-gradient(135deg,#1A1A0D,#101008)">🎨</div>
+          <div class="product-card-body">
+            <div class="product-card-name">Laminates</div>
+            <div class="product-card-desc">100+ designs in gloss, matt, and textured finishes. Perfect for kitchen and bedroom furniture.</div>
+            <div class="product-card-items">
+              <span class="product-tag">High Gloss</span>
+              <span class="product-tag">Matt Finish</span>
+              <span class="product-tag">Textured</span>
+              <span class="product-tag">Digital Print</span>
+            </div>
+            <div class="product-card-link">View Products <span>→</span></div>
+          </div>
+        </div>
+        <div class="product-card" onclick="showPage('products')">
+          <div class="product-card-visual" style="background:linear-gradient(135deg,#1A0D1A,#100810)">🔩</div>
+          <div class="product-card-body">
+            <div class="product-card-name">Hardware</div>
+            <div class="product-card-desc">Premium SS304 hinges, handles, locks, drawer channels and hydraulic fittings.</div>
+            <div class="product-card-items">
+              <span class="product-tag">Hinges</span>
+              <span class="product-tag">Handles</span>
+              <span class="product-tag">Locks</span>
+              <span class="product-tag">Drawer Channels</span>
+            </div>
+            <div class="product-card-link">View Products <span>→</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-tag">Why Choose Us</div>
+      <h2 class="section-title">The <span>Karur Plywood</span> Difference</h2>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">💰</div>
+          <div class="why-title">Best Price Guarantee</div>
+          <div class="why-desc">We offer competitive wholesale and retail pricing. If you find a better rate for the same quality, we'll match it.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">✅</div>
+          <div class="why-title">Genuine Branded Products</div>
+          <div class="why-desc">Every product we stock is 100% original and ISI-certified. No duplicate or substandard materials — ever.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">📦</div>
+          <div class="why-title">Bulk Wholesale Available</div>
+          <div class="why-desc">Contractors, builders and dealers get special bulk pricing. Call or WhatsApp us for a custom wholesale quote.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🏪</div>
+          <div class="why-title">Retail Walk-ins Welcome</div>
+          <div class="why-desc">Visit our Karur showroom and browse our full product range. Our staff will guide you to the right product.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🎓</div>
+          <div class="why-title">Expert Advice</div>
+          <div class="why-desc">25+ years of experience means we know plywood inside-out. We'll help you pick the right grade and thickness.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🚚</div>
+          <div class="why-title">Fast Local Delivery</div>
+          <div class="why-desc">Same-day delivery within Karur for orders placed before 12 PM. We also serve Trichy, Namakkal &amp; Erode.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WA BANNER -->
+  <section class="section" style="padding:40px 0">
+    <div class="section-inner">
+      <div class="wa-banner">
+        <div class="wa-banner-icon">💬</div>
+        <div class="wa-banner-text">
+          <div class="wa-banner-title">Get Today's Price on WhatsApp</div>
+          <div class="wa-banner-sub">Send us your requirements and we'll reply within minutes with pricing, sizes and availability.</div>
+        </div>
+        <div class="wa-banner-btns">
+          <a class="btn btn-wa" href="https://wa.me/919159666538?text=Hi%2C+I+need+plywood+for+my+project.+Can+you+help%3F" target="_blank">💬 WhatsApp Now</a>
+          <a class="btn btn-outline" style="color:white;border-color:rgba(255,255,255,0.2)" href="tel:+919159666538">📞 Call Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-tag">Customer Reviews</div>
+      <h2 class="section-title">What Our <span>Customers Say</span></h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-text">Best plywood dealer in Karur, no doubt. I've been buying from them for 8 years for all my carpentry work. Genuine products, good prices and they know exactly what you need.</div>
+          <div class="testimonial-author">Rajan K.</div>
+          <div class="testimonial-role">Carpenter, Karur</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-text">Ordered plywood for my new house construction. They gave me a great bulk rate and delivered on time. The quality was excellent. Will recommend to all my friends building homes.</div>
+          <div class="testimonial-author">Meena S.</div>
+          <div class="testimonial-role">Homeowner, Trichy</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-text">Very helpful staff, wide variety of laminates to choose from. I was confused between designs and they patiently showed me all options. Got exactly what I needed for my kitchen cabinets.</div>
+          <div class="testimonial-author">Suresh M.</div>
+          <div class="testimonial-role">Interior Contractor, Namakkal</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANDS -->
+  <section class="section" style="padding-top:0">
+    <div class="section-inner">
+      <div class="section-tag">Brands We Stock</div>
+      <h2 class="section-title">Only the <span>Best Brands</span></h2>
+      <div class="brands-strip">
+        <div class="brand-chip">CenturyPly</div>
+        <div class="brand-chip">Greenply</div>
+        <div class="brand-chip">Merino</div>
+        <div class="brand-chip">Greenlam</div>
+        <div class="brand-chip">Kitply</div>
+        <div class="brand-chip">Durian</div>
+        <div class="brand-chip">Formica</div>
+        <div class="brand-chip">BWP Star</div>
+        <div class="brand-chip">Action Tesa</div>
+        <div class="brand-chip">Dorset</div>
+        <div class="brand-chip">Hettich</div>
+        <div class="brand-chip">Hafele</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP SECTION -->
+  <section class="section" style="padding-top:0">
+    <div class="section-inner">
+      <div class="section-tag">Find Us</div>
+      <h2 class="section-title">Visit Our <span>Showroom</span></h2>
+      <div class="map-container">
+        <div class="map-embed">
+          <div class="map-placeholder"></div>
+          <div class="map-pin">
+            <div class="map-pin-icon">📍</div>
+            <div class="map-pin-name">Karur Plywood & Company</div>
+            <div class="map-pin-label">Karur, Tamil Nadu 639 001</div>
+            <br/>
+            <a class="btn btn-primary" href="https://maps.google.com/?q=Karur+Plywood+Company+Karur+Tamil+Nadu" target="_blank" style="display:inline-flex">🗺️ Open in Maps</a>
+          </div>
+        </div>
+        <div class="map-info">
+          <div class="map-info-item">
+            <div class="map-info-icon">📍</div>
+            <div>
+              <div class="map-info-label">Address</div>
+              <div class="map-info-value">Main Road, Karur<br/>Tamil Nadu - 639 001</div>
+            </div>
+          </div>
+          <div class="map-info-item">
+            <div class="map-info-icon">📞</div>
+            <div>
+              <div class="map-info-label">Phone</div>
+              <div class="map-info-value">+91 99999 99999</div>
+            </div>
+          </div>
+          <div class="map-info-item">
+            <div class="map-info-icon">⏰</div>
+            <div>
+              <div class="map-info-label">Hours</div>
+              <div class="map-info-value">Mon–Sat: 9 AM – 7 PM<br/>Sunday: Closed</div>
+            </div>
+          </div>
+          <div class="map-info-item">
+            <div class="map-info-icon">💬</div>
+            <div>
+              <div class="map-info-label">WhatsApp</div>
+              <div class="map-info-value">+91 99999 99999</div>
+            </div>
+          </div>
+          <a class="btn btn-wa" href="https://wa.me/919159666538?text=Hi%2C+I%27d+like+to+visit+your+showroom.+What+are+your+hours%3F" target="_blank" style="margin-top:8px">💬 Chat Before Visiting</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-home -->
+
+
+<!-- ══════════════════════════════════════════════════
+     ████  PAGE: ABOUT  ████
+══════════════════════════════════════════════════ -->
+<div class="page" id="page-about">
+
+  <div class="about-hero">
+    <div class="about-hero-inner">
+      <div>
+        <div class="section-tag">Our Story</div>
+        <h1 class="about-story-title">25+ Years of Building <span style="color:var(--wood-light)">Karur's Trust</span></h1>
+        <p class="about-story-body">Karur Plywood and Company was founded with one simple belief — that quality building materials, sold at honest prices, can transform homes and livelihoods. Starting as a small retail shop in Karur, we have grown into one of the region's most trusted wholesale and retail suppliers of plywood, doors, laminates and hardware.</p>
+        <p class="about-story-body">Today, we serve hundreds of contractors, carpenters, builders and homeowners across Karur, Trichy, Namakkal and the surrounding districts. Our team of experienced professionals helps every customer — from a first-time homebuilder to a seasoned contractor — choose exactly the right product for their project.</p>
+        <p class="about-story-body">We believe in relationships, not just transactions. That's why our customers keep coming back, year after year.</p>
+        <div style="display:flex;gap:14px;margin-top:28px;flex-wrap:wrap">
+          <a class="btn btn-wa" href="https://wa.me/919159666538?text=Hi%2C+I+want+to+know+more+about+your+shop." target="_blank">💬 Chat With Us</a>
+          <button class="btn btn-outline" onclick="showPage('products')">View Our Products →</button>
+        </div>
+      </div>
+      <div class="about-visual">
+        <span style="position:relative;z-index:2;font-size:100px">🪵</span>
+        <div class="about-visual-decor"></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-tag">By the Numbers</div>
+      <h2 class="section-title">Trusted by <span>Hundreds</span></h2>
+      <div class="milestones">
+        <div class="milestone">
+          <div class="milestone-num">25+</div>
+          <div class="milestone-label">Years in Business</div>
+        </div>
+        <div class="milestone">
+          <div class="milestone-num">500+</div>
+          <div class="milestone-label">Happy Customers</div>
+        </div>
+        <div class="milestone">
+          <div class="milestone-num">20+</div>
+          <div class="milestone-label">Premium Brands</div>
+        </div>
+        <div class="milestone">
+          <div class="milestone-num">4</div>
+          <div class="milestone-label">Product Categories</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-tag">Our Values</div>
+      <h2 class="section-title">What We <span>Stand For</span></h2>
+      <div class="about-values">
+        <div class="value-card">
+          <div class="value-icon">🎯</div>
+          <div class="value-title">Quality First</div>
+          <div class="value-desc">We stock only ISI-marked, BIS-certified products from nationally trusted brands. No compromise on quality.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">🤝</div>
+          <div class="value-title">Honest Pricing</div>
+          <div class="value-desc">Transparent, market-fair pricing for both retail and wholesale customers. No hidden charges.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">💡</div>
+          <div class="value-title">Expert Guidance</div>
+          <div class="value-desc">Our team helps you pick the right product for your specific use — kitchen, bedroom, construction or outdoor.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">🌱</div>
+          <div class="value-title">Community First</div>
+          <div class="value-desc">We are proud to be a Karur-based business serving local builders, carpenters and families for generations.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="section-inner">
+      <div class="wa-banner">
+        <div class="wa-banner-icon">🏪</div>
+        <div class="wa-banner-text">
+          <div class="wa-banner-title">Come Visit Our Showroom</div>
+          <div class="wa-banner-sub">See and feel the quality for yourself. Our showroom in Karur is open Mon–Sat, 9 AM to 7 PM.</div>
+        </div>
+        <div class="wa-banner-btns">
+          <button class="btn btn-wa" onclick="showPage('location')">📍 Get Directions</button>
+          <a class="btn btn-outline" style="color:white;border-color:rgba(255,255,255,0.2)" href="https://wa.me/919159666538?text=Hi%2C+I%27d+like+to+visit+your+showroom+in+Karur." target="_blank">💬 WhatsApp Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-about -->
+
+
+<!-- ══════════════════════════════════════════════════
+     ████  PAGE: PRODUCTS  ████
+══════════════════════════════════════════════════ -->
+<div class="page" id="page-products">
+
+  <div class="products-page-hero">
+    <div class="section-inner">
+      <div class="section-tag">Our Products</div>
+      <h1 class="section-title">Premium <span>Building Materials</span></h1>
+      <p style="font-size:16px;color:var(--text-muted);margin-top:12px">Wholesale &amp; Retail | ISI Certified | All Major Brands | Karur's Widest Selection</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px">
+        <a class="btn btn-wa" href="https://wa.me/919159666538?text=Hi%2C+I+need+a+price+list+for+your+products." target="_blank">💬 Get Price List on WhatsApp</a>
+        <a class="btn btn-outline" href="tel:+919159666538">📞 Call for Bulk Quote</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-inner">
+      <div class="product-categories">
+
+        <!-- PLYWOOD -->
+        <div class="product-category-section" id="cat-plywood">
+          <div class="product-category-header">
+            <h2 class="product-category-title">
+              <div class="product-category-icon-big">🪵</div>
+              Plywood
+            </h2>
+            <a class="btn btn-wa" href="https://wa.me/919159666538?text=Hi%2C+I+need+plywood+pricing+and+availability.+Can+you+help%3F" target="_blank">💬 Enquire on WhatsApp</a>
+          </div>
+          <p style="margin-bottom:28px;max-width:680px">We stock the widest range of plywood in Karur — from basic commercial grade to high-end marine and film-faced varieties. All our plywood is ISI-marked, genuinely branded and available in multiple thickness options from 4mm to 25mm.</p>
+          <div class="product-items-grid">
+            <div class="product-item-card">
+              <span class="product-item-emoji">🏆</span>
+              <div class="product-item-name">BWR Grade Plywood</div>
+              <div class="product-item-desc">Boiling Water Resistant plywood — ideal for kitchens, bathrooms and areas with high moisture exposure. IS:303 certified.</div>
+              <div class="product-item-specs">
+                <span class="product-tag">IS:303 Certified</span>
+                <span class="product-tag">4mm – 25mm</span>
+                <span class="product-tag">8×4 ft Standard</span>
+              </div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+BWR+plywood+pricing." target="_blank">💬 Get Price</a>
+            </div>
+            <div class="product-item-card">
+              <span class="product-item-emoji">🪵</span>
+              <div class="product-item-name">MR Grade Plywood</div>
+              <div class="product-item-desc">Moisture Resistant plywood for interior furniture, wardrobes and wall paneling. Best value for interior applications.</div>
+              <div class="product-item-specs">
+                <span class="product-tag">IS:303 Certified</span>
+                <span class="product-tag">6mm – 19mm</span>
+                <span class="product-tag">Furniture Grade</span>
+              </div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+MR+plywood+pricing." target="_blank">💬 Get Price</a>
+            </div>
+            <div class="product-item-card">
+              <span class="product-item-emoji">🏗️</span>
+              <div class="product-item-name">Commercial Plywood</div>
+              <div class="product-item-desc">Economical plywood for shuttering, packing and construction applications. Available in large quantities for bulk orders.</div>
+              <div class="product-item-specs">
+                <span class="product-tag">Bulk Available</span>
+                <span class="product-tag">6mm – 25mm</span>
+                <span class="product-tag">Construction Use</span>
+              </div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+commercial+plywood+in+bulk." target="_blank">💬 Get Price</a>
+            </div>
+            <div class="product-item-card">
+              <span class="product-item-emoji">⚓</span>
+              <div class="product-item-name">Marine Plywood</div>
+              <div class="product-item-desc">Fully waterproof plywood for external use, boat building and areas with direct water contact. IS:710 certified.</div>
+              <div class="product-item-specs">
+                <span class="product-tag">IS:710 Certified</span>
+                <span class="product-tag">Fully Waterproof</span>
+                <span class="product-tag">External Use</span>
+              </div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+marine+plywood." target="_blank">💬 Get Price</a>
+            </div>
+            <div class="product-item-card">
+              <span class="product-item-emoji">🎬</span>
+              <div class="product-item-name">Film-Faced Plywood</div>
+              <div class="product-item-desc">Smooth film-coated shuttering plywood for concrete formwork. Reusable multiple times, ideal for large construction projects.</div>
+              <div class="product-item-specs">
+                <span class="product-tag">Reusable</span>
+                <span class="product-tag">Formwork</span>
+                <span class="product-tag">12mm – 18mm</span>
+              </div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+film+faced+plywood." target="_blank">💬 Get Price</a>
+            </div>
+            <div class="product-item-card">
+              <span class="product-item-emoji">🧱</span>
+              <div class="product-item-name">Block Board</div>
+              <div class="product-item-desc">Solid wood core block board for doors, shelves and tables where rigidity and flatness are critical.</div>
+              <div class="product-item-specs">
+                <span class="product-tag">Solid Core</span>
+                <span class="product-tag">19mm – 25mm</span>
+                <span class="product-tag">Door/Shelf Use</span>
+              </div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+block+board." target="_blank">💬 Get Price</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- DOORS -->
+        <div class="product-category-section" id="cat-doors">
+          <div class="product-category-header">
+            <h2 class="product-category-title">
+              <div class="product-category-icon-big">🚪</div>
+              Doors
+            </h2>
+            <a class="btn btn-wa" href="https://wa.me/919159666538?text=Hi%2C+I%27m+looking+for+doors+for+my+home.+What+options+do+you+have%3F" target="_blank">💬 Enquire on WhatsApp</a>
+          </div>
+          <p style="margin-bottom:28px;max-width:680px">We stock a comprehensive range of interior and exterior doors suitable for homes, apartments and commercial spaces. Standard sizes and custom orders available.</p>
+          <div class="product-items-grid">
+            <div class="product-item-card">
+              <span class="product-item-emoji">🚪</span>
+              <div class="product-item-name">Flush Doors (Solid)</div>
+              <div class="product-item-desc">Solid core flush doors for main entrance and heavy-duty interior use. Strong, durable and long-lasting.</div>
+              <div class="product-item-specs">
+                <span class="product-tag">Solid Core</span>
+                <span class="product-tag">Teak/Gurjan Face</span>
+                <span class="product-tag">Custom Sizes</span>
+              </div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+solid+flush+doors+pricing." target="_blank">💬 Get Price</a>
+            </div>
+            <div class="product-item-card">
+              <span class="product-item-emoji">🪟</span>
+              <div class="product-item-name">Flush Doors (Hollow)</div>
+              <div class="product-item-desc">Lightweight hollow core flush doors for bedrooms and bathrooms. Economical option without compromising appearance.</div>
+              <div class="product-item-specs">
+                <span class="product-tag">Lightweight</span>
+                <span class="product-tag">Economical</span>
+                <span class="product-tag">Bedroom Use</span>
+              </div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+hollow+flush+door+pricing." target="_blank">💬 Get Price</a>
+            </div>
+            <div class="product-item-card">
+              <span class="product-item-emoji">🏛️</span>
+              <div class="product-item-name">Moulded Doors</div>
+              <div class="product-item-desc">Elegant pre-finished moulded skin doors with decorative panel patterns. Ready to paint or polish.</div>
+              <div class="product-item-specs">
+                <span class="product-tag">Pre-moulded Skin</span>
+                <span class="product-tag">Decorative</span>
+                <span class="product-tag">Ready to Finish</span>
+              </div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+moulded+door+pricing." target="_blank">💬 Get Price</a>
+            </div>
+            <div class="product-item-card">
+              <span class="product-item-emoji">💧</span>
+              <div class="product-item-name">PVC Doors</div>
+              <div class="product-item-desc">Fully waterproof PVC doors — best choice for bathrooms and wet areas. Termite-proof, rust-free and zero maintenance.</div>
+              <div class="product-item-specs">
+                <span class="product-tag">100% Waterproof</span>
+                <span class="product-tag">Termite-proof</span>
+                <span class="product-tag">Bathroom Use</span>
+              </div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+PVC+door+pricing." target="_blank">💬 Get Price</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- LAMINATES -->
+        <div class="product-category-section" id="cat-laminates">
+          <div class="product-category-header">
+            <h2 class="product-category-title">
+              <div class="product-category-icon-big">🎨</div>
+              Laminates
+            </h2>
+            <a class="btn btn-wa" href="https://wa.me/919159666538?text=Hi%2C+I%27m+looking+for+laminate+sheet+designs+for+my+furniture." target="_blank">💬 Enquire on WhatsApp</a>
+          </div>
+          <p style="margin-bottom:28px;max-width:680px">Over 100 laminate designs available across all finishes. Whether you're doing a kitchen renovation, bedroom wardrobe or commercial furniture — we have the right laminate for you.</p>
+          <div class="product-items-grid">
+            <div class="product-item-card">
+              <span class="product-item-emoji">✨</span>
+              <div class="product-item-name">High Gloss Laminates</div>
+              <div class="product-item-desc">Mirror-finish glossy laminates that reflect light beautifully. Perfect for kitchen shutters and modern furniture.</div>
+              <div class="product-item-specs">
+                <span class="product-tag">Mirror Finish</span>
+                <span class="product-tag">Kitchen Use</span>
+                <span class="product-tag">Merino · Greenlam</span>
+              </div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+high+gloss+laminate+designs." target="_blank">💬 View Designs</a>
+            </div>
+            <div class="product-item-card">
+              <span class="product-item-emoji">🖤</span>
+              <div class="product-item-name">Matt Finish Laminates</div>
+              <div class="product-item-desc">Sophisticated non-reflective matt laminates. Hides fingerprints and scratches — ideal for high-usage furniture.</div>
+              <div class="product-item-specs">
+                <span class="product-tag">Anti-fingerprint</span>
+                <span class="product-tag">Modern Look</span>
+                <span class="product-tag">Low Maintenance</span>
+              </div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+matt+finish+laminate+options." target="_blank">💬 View Designs</a>
+            </div>
+            <div class="product-item-card">
+              <span class="product-item-emoji">🌿</span>
+              <div class="product-item-name">Wood Texture Laminates</div>
+              <div class="product-item-desc">Realistic wood grain textured laminates that give a natural wood look without the cost. Available in teak, oak, walnut &amp; more.</div>
+              <div class="product-item-specs">
+                <span class="product-tag">Wood Grain</span>
+                <span class="product-tag">Teak · Oak · Walnut</span>
+                <span class="product-tag">Natural Look</span>
+              </div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+wood+texture+laminates." target="_blank">💬 View Designs</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- HARDWARE -->
+        <div class="product-category-section" id="cat-hardware">
+          <div class="product-category-header">
+            <h2 class="product-category-title">
+              <div class="product-category-icon-big">🔩</div>
+              Hardware
+            </h2>
+            <a class="btn btn-wa" href="https://wa.me/919159666538?text=Hi%2C+I+need+hardware+fittings+for+my+furniture." target="_blank">💬 Enquire on WhatsApp</a>
+          </div>
+          <p style="margin-bottom:28px;max-width:680px">Complete range of premium-grade furniture and door hardware. SS304 stainless steel products available for long-lasting performance in all conditions.</p>
+          <div class="product-items-grid">
+            <div class="product-item-card">
+              <span class="product-item-emoji">🔗</span>
+              <div class="product-item-name">Hinges &amp; Handles</div>
+              <div class="product-item-desc">SS304 heavy-duty hinges, concealed hinges, soft-close hinges and designer handles for all furniture types.</div>
+              <div class="product-item-specs"><span class="product-tag">SS304 Grade</span><span class="product-tag">Soft-close Options</span></div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+hinges+and+handles+pricing." target="_blank">💬 Get Price</a>
+            </div>
+            <div class="product-item-card">
+              <span class="product-item-emoji">🔒</span>
+              <div class="product-item-name">Locks &amp; Latches</div>
+              <div class="product-item-desc">Deadbolt locks, mortice locks, cabin hooks, door stoppers and magnetic catches. Full range for interior and exterior doors.</div>
+              <div class="product-item-specs"><span class="product-tag">Mortice Locks</span><span class="product-tag">Deadbolt</span></div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+locks+pricing." target="_blank">💬 Get Price</a>
+            </div>
+            <div class="product-item-card">
+              <span class="product-item-emoji">📦</span>
+              <div class="product-item-name">Drawer Systems</div>
+              <div class="product-item-desc">Ball-bearing drawer channels, tandem box systems and soft-close undermount slides for smooth, silent operation.</div>
+              <div class="product-item-specs"><span class="product-tag">Soft-close</span><span class="product-tag">Ball Bearing</span></div>
+              <a class="btn btn-wa" style="font-size:13px;padding:9px 16px" href="https://wa.me/919159666538?text=Hi%2C+I+need+drawer+channel+pricing." target="_blank">💬 Get Price</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FAQ -->
+      <div style="margin-top:80px">
+        <div class="section-tag">Common Questions</div>
+        <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              What is the difference between BWR and MR grade plywood?
+              <span class="faq-arrow">▼</span>
+            </button>
+            <div class="faq-a">BWR (Boiling Water Resistant) plywood is fully moisture-resistant and ideal for kitchens, bathrooms and humid areas. MR (Moisture Resistant) plywood resists light moisture only and is best suited for interior furniture like wardrobes and bedroom cabinets. For kitchens and bathrooms, always use BWR.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Do you offer wholesale pricing for contractors and builders?
+              <span class="faq-arrow">▼</span>
+            </button>
+            <div class="faq-a">Yes, absolutely. We offer special wholesale rates for contractors, carpenters, interior designers and builders who buy in bulk. Please WhatsApp or call us with your requirements and we'll give you a custom quote based on quantity.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              What plywood thickness should I use for kitchen furniture?
+              <span class="faq-arrow">▼</span>
+            </button>
+            <div class="faq-a">For kitchen cabinets and shutters, we recommend 18mm BWR grade plywood for the carcass (body) and 12mm for shelves. For the kitchen bottom, 19mm or 25mm is preferred for strength. Our team can guide you based on your specific design.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              Do you deliver outside Karur?
+              <span class="faq-arrow">▼</span>
+            </button>
+            <div class="faq-a">Yes, we deliver to Trichy, Namakkal, Erode and nearby districts. Delivery charges may apply based on quantity and distance. WhatsApp us with your location and order details for a delivery quote.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              How do I know if plywood is genuine and ISI-certified?
+              <span class="faq-arrow">▼</span>
+            </button>
+            <div class="faq-a">Genuine ISI-marked plywood has a BIS (Bureau of Indian Standards) stamp printed on the sheet, along with the licence number and manufacturer details. At Karur Plywood, we source only from authorised dealers of CenturyPly, Greenply and other reputed brands, so you can always trust our products.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div><!-- /page-products -->
+
+
+<!-- ══════════════════════════════════════════════════
+     ████  PAGE: CONTACT  ████
+══════════════════════════════════════════════════ -->
+<div class="page" id="page-contact">
+
+  <div style="background:linear-gradient(135deg,var(--surface),var(--bg2));border-bottom:1px solid var(--border);padding:70px 0;text-align:center">
+    <div class="section-inner" style="max-width:600px">
+      <div class="section-tag">Get In Touch</div>
+      <h1 class="section-title">Contact <span>Us</span></h1>
+      <p style="font-size:16px;color:var(--text-muted);margin-top:12px">We're here to help. Reach us on WhatsApp, phone, or visit our showroom in Karur.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-inner">
+      <div class="contact-grid">
+        <div>
+          <div class="wa-contact-card">
+            <div class="wa-contact-icon">💬</div>
+            <div>
+              <div class="wa-contact-title">WhatsApp — Fastest Response</div>
+              <div class="wa-contact-sub">Send us your requirements and get a reply in minutes</div>
+            </div>
+          </div>
+          <a class="btn btn-wa" style="width:100%;justify-content:center;margin-bottom:32px" href="https://wa.me/919159666538?text=Hi%2C+I+need+help+with+a+product+enquiry." target="_blank">💬 Open WhatsApp Chat</a>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📞</div>
+            <div>
+              <div class="contact-info-label">Phone</div>
+              <div class="contact-info-value">+91 99999 99999</div>
+              <div class="contact-info-sub">Mon–Sat, 9 AM – 7 PM</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📍</div>
+            <div>
+              <div class="contact-info-label">Address</div>
+              <div class="contact-info-value">Karur Plywood and Company<br/>Main Road, Karur<br/>Tamil Nadu – 639 001</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">⏰</div>
+            <div>
+              <div class="contact-info-label">Business Hours</div>
+              <div class="contact-info-value">Monday – Saturday: 9:00 AM – 7:00 PM</div>
+              <div class="contact-info-sub">Sunday: Closed</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📧</div>
+            <div>
+              <div class="contact-info-label">Email</div>
+              <div class="contact-info-value">info@karurplywood.com</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="contact-form-card">
+            <div class="contact-form-title">Send an Enquiry</div>
+            <div class="form-group">
+              <label class="form-label">Your Name</label>
+              <input class="form-input" type="text" placeholder="e.g. Rajan Kumar"/>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Phone Number</label>
+                <input class="form-input" type="tel" placeholder="+91 99999 99999"/>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Location / City</label>
+                <input class="form-input" type="text" placeholder="e.g. Karur, Trichy"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Product Interested In</label>
+              <select class="form-input">
+                <option value="">Select a product category</option>
+                <option>Plywood (BWR / MR / Commercial)</option>
+                <option>Doors (Flush / Moulded / PVC)</option>
+                <option>Laminates &amp; Decorative Sheets</option>
+                <option>Hardware Fittings</option>
+                <option>Multiple Products</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Your Message / Requirements</label>
+              <textarea class="form-input" rows="4" placeholder="e.g. I need 20 sheets of BWR plywood 18mm for my kitchen renovation..."></textarea>
+            </div>
+            <button class="btn btn-wa" style="width:100%;justify-content:center" onclick="sendWhatsAppForm()">
+              💬 Send via WhatsApp
+            </button>
+            <p style="font-size:12px;color:var(--text-muted);text-align:center;margin-top:12px">This will open WhatsApp with your message pre-filled.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-contact -->
+
+
+<!-- ══════════════════════════════════════════════════
+     ████  PAGE: LOCATION  ████
+══════════════════════════════════════════════════ -->
+<div class="page" id="page-location">
+
+  <div class="location-hero">
+    <div class="section-inner" style="max-width:700px;text-align:center">
+      <div class="section-tag">Find Our Showroom</div>
+      <h1 class="section-title">We Are in <span>Karur, Tamil Nadu</span></h1>
+      <p style="font-size:16px;color:var(--text-muted);margin-top:12px;margin-bottom:28px">Serving Karur, Trichy, Namakkal, Erode and surrounding districts. Come visit our showroom or call us before visiting.</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a class="btn btn-primary" href="https://maps.google.com/?q=Karur+Plywood+Company+Karur+Tamil+Nadu" target="_blank">🗺️ Get Directions</a>
+        <a class="btn btn-wa" href="https://wa.me/919159666538?text=Hi%2C+I%27d+like+to+visit+your+showroom+in+Karur.+What+are+your+working+hours%3F" target="_blank">💬 Chat Before Visiting</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-inner">
+      <div class="location-grid">
+        <div class="location-map-big">
+          <div class="location-map-grid"></div>
+          <div class="location-map-content">
+            <div style="font-size:64px;margin-bottom:16px">📍</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--text);margin-bottom:6px">Karur Plywood &amp; Company</div>
+            <div style="font-size:14px;color:var(--text-muted);margin-bottom:24px">Main Road, Karur, Tamil Nadu 639 001</div>
+            <a class="btn btn-primary" href="https://maps.google.com/?q=Karur+Tamil+Nadu" target="_blank">🗺️ Open Google Maps</a>
+          </div>
+        </div>
+        <div class="location-sidebar">
+          <div class="location-card">
+            <div class="location-card-title">📍 Address</div>
+            <div class="location-card-body">
+              Karur Plywood and Company<br/>
+              Main Road, Karur<br/>
+              Tamil Nadu – 639 001<br/>
+              India
+            </div>
+          </div>
+          <div class="location-card">
+            <div class="location-card-title">⏰ Business Hours</div>
+            <div>
+              <div class="hours-row"><span class="hours-day">Monday</span><span class="hours-time">9:00 AM – 7:00 PM</span></div>
+              <div class="hours-row"><span class="hours-day">Tuesday</span><span class="hours-time">9:00 AM – 7:00 PM</span></div>
+              <div class="hours-row"><span class="hours-day">Wednesday</span><span class="hours-time">9:00 AM – 7:00 PM</span></div>
+              <div class="hours-row"><span class="hours-day">Thursday</span><span class="hours-time">9:00 AM – 7:00 PM</span></div>
+              <div class="hours-row"><span class="hours-day">Friday</span><span class="hours-time">9:00 AM – 7:00 PM</span></div>
+              <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">9:00 AM – 7:00 PM</span></div>
+              <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-closed">Closed</span></div>
+            </div>
+          </div>
+          <div class="location-card">
+            <div class="location-card-title">📞 Contact</div>
+            <div class="location-card-body">
+              Phone: <strong style="color:var(--text)">+91 99999 99999</strong><br/>
+              WhatsApp: <strong style="color:var(--wa)">+91 99999 99999</strong><br/>
+              Email: info@karurplywood.com
+            </div>
+          </div>
+          <div class="location-card">
+            <div class="location-card-title">🗺️ Areas We Serve</div>
+            <div class="service-areas">
+              <span class="area-tag">Karur</span>
+              <span class="area-tag">Trichy</span>
+              <span class="area-tag">Namakkal</span>
+              <span class="area-tag">Erode</span>
+              <span class="area-tag">Dindigul</span>
+              <span class="area-tag">Salem</span>
+              <span class="area-tag">Coimbatore</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:60px">
+        <div class="section-tag">Nearby Landmarks</div>
+        <h2 class="section-title">Easy to <span>Find Us</span></h2>
+        <div class="why-grid" style="margin-top:32px">
+          <div class="why-card">
+            <div class="why-icon">🚌</div>
+            <div class="why-title">Near Bus Stand</div>
+            <div class="why-desc">Our shop is conveniently located near the main Karur Bus Stand. Easy to reach by bus, auto or cab.</div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">🚗</div>
+            <div class="why-title">Parking Available</div>
+            <div class="why-desc">Ample parking space available in front of our showroom. Drive straight in — no parking hassles.</div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">🏪</div>
+            <div class="why-title">Large Showroom</div>
+            <div class="why-desc">Browse our complete product range in person. Touchable samples, brand displays and expert staff to assist you.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div><!-- /page-location -->
+
+
+<!-- ══════════════════════════════════════════════════
+     ████  PAGE: BLOG  ████
+══════════════════════════════════════════════════ -->
+<div class="page" id="page-blog">
+
+  <div style="background:linear-gradient(135deg,var(--surface),var(--bg2));border-bottom:1px solid var(--border);padding:70px 0;text-align:center">
+    <div class="section-inner" style="max-width:700px">
+      <div class="section-tag">Knowledge Base</div>
+      <h1 class="section-title">Plywood & Hardware <span>Guide</span></h1>
+      <p style="font-size:16px;color:var(--text-muted);margin-top:12px">Expert advice, buying guides and tips from Karur's most trusted plywood dealer.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-inner">
+      <div class="blog-grid">
+        <div class="blog-card">
+          <div class="blog-card-visual" style="background:linear-gradient(135deg,#2A1A08,#1a1006)">🪵</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-cat">Plywood Guide</span>
+              <span class="blog-card-read">· 5 min read</span>
+            </div>
+            <div class="blog-card-title">BWR vs MR Plywood — Which One Should You Choose?</div>
+            <div class="blog-card-excerpt">Confused between BWR and MR plywood? Learn the key differences, best uses and which grade is right for your kitchen, bedroom or bathroom.</div>
+            <div class="blog-card-footer">
+              <span class="blog-card-author">Karur Plywood Team</span>
+              <span class="blog-read-link">Read →</span>
+            </div>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-card-visual" style="background:linear-gradient(135deg,#1A1A0D,#101008)">📏</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-cat">Buying Guide</span>
+              <span class="blog-card-read">· 6 min read</span>
+            </div>
+            <div class="blog-card-title">Plywood Thickness Guide — What to Use for Furniture, Flooring & Roofing</div>
+            <div class="blog-card-excerpt">From 4mm to 25mm — a complete guide to choosing the right plywood thickness for every application in your home or office.</div>
+            <div class="blog-card-footer">
+              <span class="blog-card-author">Karur Plywood Team</span>
+              <span class="blog-read-link">Read →</span>
+            </div>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-card-visual" style="background:linear-gradient(135deg,#1A0D0D,#100808)">🎨</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-cat">Interior Design</span>
+              <span class="blog-card-read">· 4 min read</span>
+            </div>
+            <div class="blog-card-title">Top 5 Laminate Sheet Designs for Kitchen Cabinets in 2025</div>
+            <div class="blog-card-excerpt">Discover the trending laminate sheet designs for modular kitchens in 2025 — from bold gloss finishes to natural wood textures.</div>
+            <div class="blog-card-footer">
+              <span class="blog-card-author">Karur Plywood Team</span>
+              <span class="blog-read-link">Read →</span>
+            </div>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-card-visual" style="background:linear-gradient(135deg,#0D1A1A,#081010)">🏗️</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-cat">Construction</span>
+              <span class="blog-card-read">· 7 min read</span>
+            </div>
+            <div class="blog-card-title">How to Estimate Plywood Requirement for a 3BHK House</div>
+            <div class="blog-card-excerpt">A step-by-step guide for builders and homeowners to calculate the total plywood needed for a standard 3BHK house construction.</div>
+            <div class="blog-card-footer">
+              <span class="blog-card-author">Karur Plywood Team</span>
+              <span class="blog-read-link">Read →</span>
+            </div>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-card-visual" style="background:linear-gradient(135deg,#1A100D,#100A08)">🚪</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-cat">Doors Guide</span>
+              <span class="blog-card-read">· 5 min read</span>
+            </div>
+            <div class="blog-card-title">Flush Door vs Panel Door — Pros, Cons & Best Uses</div>
+            <div class="blog-card-excerpt">Can't decide between flush and panel doors for your home? Here's everything you need to know about both door types before you buy.</div>
+            <div class="blog-card-footer">
+              <span class="blog-card-author">Karur Plywood Team</span>
+              <span class="blog-read-link">Read →</span>
+            </div>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-card-visual" style="background:linear-gradient(135deg,#1A1506,#100E03)">🏆</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-cat">Brand Comparison</span>
+              <span class="blog-card-read">· 8 min read</span>
+            </div>
+            <div class="blog-card-title">CenturyPly vs Greenply vs Kitply — Which Brand is Best in 2025?</div>
+            <div class="blog-card-excerpt">A detailed, unbiased comparison of India's top plywood brands — quality, price, durability and which one is worth your money.</div>
+            <div class="blog-card-footer">
+              <span class="blog-card-author">Karur Plywood Team</span>
+              <span class="blog-read-link">Read →</span>
+            </div>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-card-visual" style="background:linear-gradient(135deg,#0D1A0D,#081008)">💰</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-cat">Pricing</span>
+              <span class="blog-card-read">· 3 min read</span>
+            </div>
+            <div class="blog-card-title">Plywood Price List in Tamil Nadu — Updated 2025 Rates</div>
+            <div class="blog-card-excerpt">Latest plywood prices in Tamil Nadu for BWR, MR and commercial grade plywood. Updated market rates for all major brands.</div>
+            <div class="blog-card-footer">
+              <span class="blog-card-author">Karur Plywood Team</span>
+              <span class="blog-read-link">Read →</span>
+            </div>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-card-visual" style="background:linear-gradient(135deg,#1A0D1A,#100810)">⚠️</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-cat">Tips &amp; Advice</span>
+              <span class="blog-card-read">· 5 min read</span>
+            </div>
+            <div class="blog-card-title">5 Mistakes to Avoid When Buying Plywood for Construction</div>
+            <div class="blog-card-excerpt">Common buying mistakes that cost homeowners and builders thousands of rupees — and how to avoid them when purchasing plywood.</div>
+            <div class="blog-card-footer">
+              <span class="blog-card-author">Karur Plywood Team</span>
+              <span class="blog-read-link">Read →</span>
+            </div>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-card-visual" style="background:linear-gradient(135deg,#0D1520,#081018)">🔩</div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="blog-card-cat">Hardware Guide</span>
+              <span class="blog-card-read">· 4 min read</span>
+            </div>
+            <div class="blog-card-title">Best Hardware Fittings for Modular Kitchen Cabinets</div>
+            <div class="blog-card-excerpt">From soft-close hinges to pull-out drawers — the complete guide to choosing the right hardware fittings for your modular kitchen.</div>
+            <div class="blog-card-footer">
+              <span class="blog-card-author">Karur Plywood Team</span>
+              <span class="blog-read-link">Read →</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:60px">
+        <div class="wa-banner">
+          <div class="wa-banner-icon">💬</div>
+          <div class="wa-banner-text">
+            <div class="wa-banner-title">Still Have Questions?</div>
+            <div class="wa-banner-sub">Our experts in Karur are happy to guide you. Chat with us on WhatsApp — we reply within minutes.</div>
+          </div>
+          <div class="wa-banner-btns">
+            <a class="btn btn-wa" href="https://wa.me/919159666538?text=Hi%2C+I+have+a+question+about+plywood.+Can+you+help%3F" target="_blank">💬 Ask on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-blog -->
+
+
+<!-- ════════════ FOOTER (shared) ════════════ -->
+<footer>
+  <div class="footer-main">
+    <div>
+      <div class="nav-logo" style="cursor:default">
+        <div class="nav-logo-icon">🪵</div>
+        <div>
+          <div class="nav-logo-text">Karur Plywood</div>
+          <div class="nav-logo-sub">&amp; Company</div>
+        </div>
+      </div>
+      <p class="footer-brand-desc">Karur's most trusted wholesale and retail plywood, doors, laminates and hardware store. 25+ years of quality and service.</p>
+      <div class="footer-social">
+        <div class="social-btn">📘</div>
+        <div class="social-btn">📸</div>
+        <div class="social-btn">▶️</div>
+        <a class="social-btn" href="https://wa.me/919159666538" target="_blank">💬</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigation</div>
+      <div class="footer-links">
+        <a class="footer-link" onclick="showPage('home')">Home</a>
+        <a class="footer-link" onclick="showPage('about')">About Us</a>
+        <a class="footer-link" onclick="showPage('products')">Products</a>
+        <a class="footer-link" onclick="showPage('blog')">Blog</a>
+        <a class="footer-link" onclick="showPage('location')">Location</a>
+        <a class="footer-link" onclick="showPage('contact')">Contact</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Products</div>
+      <div class="footer-links">
+        <a class="footer-link" onclick="showPage('products')">Plywood</a>
+        <a class="footer-link" onclick="showPage('products')">Doors</a>
+        <a class="footer-link" onclick="showPage('products')">Laminates</a>
+        <a class="footer-link" onclick="showPage('products')">Hardware</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact Us</div>
+      <div class="footer-links">
+        <div class="footer-link">📞 +91 99999 99999</div>
+        <div class="footer-link">📍 Karur, Tamil Nadu</div>
+        <div class="footer-link">⏰ Mon–Sat: 9AM–7PM</div>
+        <a class="footer-link" href="https://wa.me/919159666538?text=Hi" target="_blank" style="color:var(--wa)">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-bottom-text">© 2025 Karur Plywood and Company. All rights reserved.</div>
+    <div class="footer-bottom-links">
+      <span class="footer-bottom-link">Privacy Policy</span>
+      <span class="footer-bottom-link">Sitemap</span>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+/* ═══════════ PAGE ROUTING ═══════════ */
+function showPage(pageId) {
+  // Hide all pages
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  // Show target
+  const target = document.getElementById('page-' + pageId);
+  if (target) target.classList.add('active');
+  // Update nav active state
+  document.querySelectorAll('[data-page]').forEach(a => {
+    a.classList.toggle('active', a.dataset.page === pageId);
+  });
+  // Scroll to top
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  // Close mobile nav
+  document.getElementById('mobileNav').classList.remove('open');
+  return false;
+}
+
+/* ═══════════ MOBILE NAV ═══════════ */
+function toggleMobileNav() {
+  document.getElementById('mobileNav').classList.toggle('open');
+}
+
+/* ═══════════ FAQ ACCORDION ═══════════ */
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  // Close all
+  document.querySelectorAll('.faq-item').forEach(f => f.classList.remove('open'));
+  // Toggle clicked
+  if (!isOpen) item.classList.add('open');
+}
+
+/* ═══════════ WHATSAPP FORM ═══════════ */
+function sendWhatsAppForm() {
+  const name = document.querySelector('input[type=text]')?.value || '';
+  const phone = document.querySelector('input[type=tel]')?.value || '';
+  const product = document.querySelector('select')?.value || '';
+  const msg = document.querySelector('textarea')?.value || '';
+  const text = `Hi, my name is ${name}. Phone: ${phone}. I'm interested in: ${product}. ${msg}`;
+  const url = 'https://wa.me/919159666538?text=' + encodeURIComponent(text);
+  window.open(url, '_blank');
+}
+
+/* ═══════════ NAV SCROLL EFFECT ═══════════ */
+window.addEventListener('scroll', () => {
+  const nav = document.querySelector('nav');
+  if (window.scrollY > 20) {
+    nav.style.background = 'rgba(14,11,8,0.98)';
+    nav.style.boxShadow = '0 4px 30px rgba(0,0,0,0.4)';
+  } else {
+    nav.style.background = 'rgba(14,11,8,0.92)';
+    nav.style.boxShadow = 'none';
+  }
+});
+
+/* ═══════════ STAGGERED ANIMATIONS ═══════════ */
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = '1';
+      entry.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.card, .why-card, .testimonial-card, .product-card, .blog-card, .milestone, .value-card, .product-item-card').forEach((el, i) => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(20px)';
+  el.style.transition = `opacity 0.5s ease ${(i % 4) * 0.08}s, transform 0.5s ease ${(i % 4) * 0.08}s`;
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
